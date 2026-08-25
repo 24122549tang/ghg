@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services — AUERA</title>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --cadet: #5F8A77; --cream: #F7F5F0; --black: #1A1A1A;
+            --shadow: 5px 5px 0px var(--black); --border: 3px solid var(--black);
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Prompt', sans-serif; }
+        body { background-color: var(--cream); color: var(--black); }
+        
+        nav { display: flex; justify-content: space-between; align-items: center; padding: 20px 5%; background: var(--cream); border-bottom: var(--border); position: sticky; top: 0; z-index: 1000; }
+        .logo { font-size: 28px; font-weight: 800; color: var(--black); text-decoration: none; }
+        .nav-links { display: flex; gap: 30px; list-style: none; }
+        .nav-links a { text-decoration: none; font-weight: 600; color: var(--black); }
+        .nav-links a:hover, .nav-links a.active { color: var(--cadet); text-decoration: underline; }
+
+        .container { padding: 80px 5%; }
+        .section-title { font-size: clamp(36px, 5vw, 60px); font-weight: 800; margin-bottom: 50px; text-align: center; }
+        
+        .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; }
+        .service-card {
+            background: #fff; border: var(--border); box-shadow: var(--shadow);
+            padding: 40px; transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .service-card:hover { transform: translateY(-5px); box-shadow: 10px 10px 0px var(--black); }
+        .service-card h3 { font-size: 24px; font-weight: 800; margin-bottom: 15px; color: var(--cadet); }
+        .service-card p { font-size: 16px; line-height: 1.6; }
+        @media(max-width: 900px) { .nav-links { display: none; } }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="logo">AUERA.</a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html" class="active">Services</a></li>
+            <li><a href="work.html">Work</a></li>
+            <li><a href="process.html">Process</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+    <div class="container">
+        <h2 class="section-title">What We Do.</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <h3>01 / Web Design</h3>
+                <p>ดีไซน์เว็บไซต์แนวใหม่ โดดเด่น ไม่ซ้ำใคร เน้นความเป็นเอกลักษณ์ของแบรนด์ (UI/UX) และใช้งานลื่นไหลบนทุกอุปกรณ์</p>
+            </div>
+            <div class="service-card">
+                <h3>02 / Front-End Dev</h3>
+                <p>แปลงดีไซน์ให้มีชีวิตชีวาด้วยโค้ดที่มีคุณภาพสูง รองรับอนิเมชั่นลื่นไหล และโหลดหน้าเว็บได้อย่างรวดเร็ว</p>
+            </div>
+            <div class="service-card">
+                <h3>03 / Brand Identity</h3>
+                <p>สร้างอัตลักษณ์แบรนด์ โทนสี กราฟิก และองค์ประกอบภาพที่ทรงพลัง ช่วยดึงดูดกลุ่มเป้าหมายในพริบตา</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>      
